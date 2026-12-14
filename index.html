@@ -1,146 +1,255 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="en" class="no-js">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ziyi Dong</title>
-  <meta name="description" content="Ziyi Dong, Ph.D. in Computer Science, Sun Yat-sen University. Learning the control layer of LLM agents and generative models.">
-  <style>
-    :root { --ink:#1b272c; --body:#2b373c; --muted:#66747a; --accent:#14615d; --rule:#dde5e2; --bg:#fbfcfb; }
-    * { box-sizing:border-box; }
-    body { margin:0; background:var(--bg); color:var(--body); font:16px/1.6 Georgia,"Liberation Serif","Times New Roman",serif; }
-    a { color:var(--accent); text-decoration:none; }
-    a:hover { text-decoration:underline; }
-    .wrap { max-width:820px; margin:0 auto; padding:48px 24px 64px; }
-    header { display:flex; gap:28px; align-items:center; padding-bottom:22px; border-bottom:1.5px solid var(--ink); }
-    header img { width:132px; height:132px; object-fit:cover; border-radius:50%; flex:none; }
-    h1 { margin:0; color:var(--ink); font:400 34px/1.15 Georgia,"Liberation Serif",serif; }
-    .role { margin:6px 0 10px; color:var(--muted); font:15px/1.4 Arial,"Liberation Sans",sans-serif; }
-    .links { font:14px/1.6 Arial,"Liberation Sans",sans-serif; }
-    .links a { margin-right:14px; white-space:nowrap; }
-    .market { margin:22px 0 0; padding:12px 16px; background:#eef5f3; border-left:3px solid var(--accent); }
-    h2 { margin:36px 0 12px; color:var(--accent); font:700 13px/1.3 Arial,"Liberation Sans",sans-serif; letter-spacing:.08em; text-transform:uppercase; }
-    h3 { margin:22px 0 8px; color:var(--ink); font:700 16px/1.4 Georgia,"Liberation Serif",serif; }
-    p { margin:0 0 12px; }
-    ul.news { margin:0; padding:0; list-style:none; }
-    ul.news li { display:grid; grid-template-columns:86px 1fr; gap:10px; margin-bottom:6px; }
-    ul.news time { color:var(--muted); font:14px/1.6 Arial,"Liberation Sans",sans-serif; }
-    .pub { margin:0 0 16px; }
-    .pub .title { color:var(--ink); font-weight:700; }
-    .pub .authors, .pub .venue { display:block; font-size:15px; }
-    .pub .venue { color:var(--muted); }
-    .pub .note { display:block; font-size:15px; color:#1d5753; }
-    .pub .plinks { font:13px/1.6 Arial,"Liberation Sans",sans-serif; }
-    .pub .plinks a { margin-right:10px; }
-    .me { font-weight:700; color:var(--ink); }
-    .legend { color:var(--muted); font-size:14px; }
-    ul.plain { margin:0; padding-left:20px; }
-    ul.plain li { margin-bottom:6px; }
-    footer { margin-top:44px; padding-top:14px; border-top:1px solid var(--rule); color:var(--muted); font:13px/1.5 Arial,"Liberation Sans",sans-serif; }
-    @media (max-width:640px) { header { flex-direction:column; align-items:flex-start; } ul.news li { grid-template-columns:1fr; gap:0; } }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ziyi Dong</title>
+<meta name="description" content="Ziyi Dong, Ph.D. in Computer Science from Sun Yat-sen University. Research on controllable generative models and LLM agents that learn their own control.">
+<meta name="theme-color" content="#0E0B24">
+<meta property="og:title" content="Ziyi Dong">
+<meta property="og:description" content="Controllable generative models and LLM agents. Looking for a postdoctoral position starting in spring 2027.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="images/site/hero-1200.webp">
+<link rel="icon" href="images/site/avatar.webp" type="image/webp">
+<link rel="preload" href="assets/fonts/cormorant-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/jakarta-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="images/site/hero-1920.webp" imagesrcset="images/site/hero-1200.webp 1200w, images/site/hero-1920.webp 1920w" imagesizes="100vw">
+<link rel="stylesheet" href="assets/site.css">
+<script>document.documentElement.classList.replace('no-js', 'js');</script>
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <img src="photo.jpg" alt="Ziyi Dong" onerror="this.remove()">
-      <div>
-        <h1>Ziyi Dong</h1>
-        <div class="role">Ph.D. in Computer Science · Sun Yat-sen University</div>
-        <div class="links">
-          <a href="mailto:rainbow-neko@outlook.com">Email</a>
-          <a href="Ziyi_Dong_CV.pdf">CV</a>
-          <a href="Ziyi_Dong_Research_Statement.pdf">Research Statement</a>
-          <a href="https://scholar.google.com/citations?user=D29MOC0AAAAJ">Google Scholar</a>
-          <a href="https://github.com/IrisRainbowNeko">GitHub</a>
-        </div>
-      </div>
-    </header>
 
-    <p class="market"><strong>I am on the job market</strong> for postdoctoral positions starting in spring 2027.</p>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></g></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></g></symbol>
+  <symbol id="i-scholar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4 2 9l10 5 10-5z"/><path d="M6 11.2V16c0 1.6 2.7 3 6 3s6-1.4 6-3v-4.8"/></g></symbol>
+  <symbol id="i-github" viewBox="0 0 16 16"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></g></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></symbol>
+  <symbol id="i-agent" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="7" width="16" height="12" rx="3"/><path d="M12 7V4M9 12h.01M15 12h.01M9.5 15.5h5"/></g></symbol>
+  <symbol id="i-sparkle" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c.6 4.3 2.7 6.4 7 7-4.3.6-6.4 2.7-7 7-.6-4.3-2.7-6.4-7-7 4.3-.6 6.4-2.7 7-7z"/><path d="M19 16c.2 1.4.9 2.1 2.3 2.3-1.4.2-2.1.9-2.3 2.3-.2-1.4-.9-2.1-2.3-2.3 1.4-.2 2.1-.9 2.3-2.3z"/></g></symbol>
+</svg>
 
-    <h2>About</h2>
-    <p>I defended my Ph.D. thesis at Sun Yat-sen University in November 2026, advised by <a href="http://www.linliang.net/">Prof. Liang Lin</a> and Prof. Pengxu Wei in the HCP Lab; the degree will be conferred in December 2026. Before that, I received my B.Eng. in Intelligence Science and Technology from Central South University.</p>
-    <p>My research is on <strong>learning the control layer of large models</strong>. An LLM becomes an agent only inside a harness that decides what it sees, which of its proposed actions run, and when it stops; a diffusion model is steered through a conditioning interface. I build methods that learn this layer from experience while the large model stays fixed: learned harnesses and self-improving controllers for LLM agents, and lightweight controllers and efficient architectures for generative models.</p>
+<header class="hero" id="top">
+  <img class="hero-art" src="images/site/hero-1920.webp" srcset="images/site/hero-1200.webp 1200w, images/site/hero-1920.webp 1920w" sizes="100vw" alt="" width="1920" height="816" fetchpriority="high">
+  <div class="hero-shade" aria-hidden="true"></div>
 
-    <h2>News</h2>
-    <ul class="news">
-      <li><time>Dec 2026</time><span>I am applying for postdoctoral positions starting in spring 2027.</span></li>
-      <li><time>Nov 2026</time><span>Defended my Ph.D. thesis, <em>Controllable Generative Models with Efficient Training and Inference</em>.</span></li>
-      <li><time>Dec 2026</time><span><em>HarnessNet</em>, a learned neural harness for frozen LLMs, is on <a href="https://arxiv.org/abs/2612.12582">arXiv</a>.</span></li>
-      <li><time>Sep 2026</time><span><em>EvoCUE</em> is on <a href="https://arxiv.org/abs/2609.34988">arXiv</a>.</span></li>
-      <li><time>2026</time><span>Paper on aligning diffusion models from real data accepted to ICML 2026.</span></li>
-      <li><time>2025</time><span>ΔConvFusion accepted to ICCV 2025; DreamArtist published in IJCV.</span></li>
-    </ul>
-
-    <h2>Selected Research</h2>
-    <p class="legend">* equal contribution · <a href="https://scholar.google.com/citations?user=D29MOC0AAAAJ">full list on Google Scholar</a></p>
-
-    <h3>LLM agents</h3>
-    <div class="pub">
-      <span class="title">HarnessNet: From Engineered Harnesses to Unified Neural Feedback Control</span>
-      <span class="authors"><span class="me">Ziyi Dong*</span>, Hao Li*, Weijian Deng, Yunhe Su, Liang Lin, Pengxu Wei</span> <span class="venue"><a href="https://arxiv.org/abs/2612.12582">arXiv:2612.12582</a>, 2026</span>
-      <span class="note">Learns the agent harness as a neural controller around a frozen LLM. Imitation matches an adapted Meta-Harness on AppWorld (86.0%); two GRPO updates from 48 training attempts raise success from 82.5% to 91.2% in a separate evaluation round.</span>
+  <div class="hero-inner wrap">
+    <div class="hero-text">
+      <p class="affil"><img class="avatar" src="images/site/avatar.webp" alt="" width="52" height="52"><span>Ph.D. in Computer Science<br>Sun Yat-sen University</span></p>
+      <h1 class="name">Ziyi Dong<span class="name-zh" lang="zh-CN">董子毅</span></h1>
+      <p class="lede">I make generative models and LLM agents controllable. My methods learn the control layer around a fixed large model: what an agent sees, which of its actions run, when it stops, and how a diffusion model is steered.</p>
+      <p class="status"><span class="dot" aria-hidden="true"></span>Looking for a postdoctoral position starting in spring 2027</p>
+      <ul class="actions">
+        <li><a class="btn btn-primary" href="mailto:rainbow-neko@outlook.com"><svg><use href="#i-mail"/></svg>Email me</a></li>
+        <li><a class="btn" href="Ziyi_Dong_CV.pdf"><svg><use href="#i-file"/></svg>CV</a></li>
+        <li><a class="btn" href="Ziyi_Dong_Research_Statement.pdf"><svg><use href="#i-file"/></svg>Research statement</a></li>
+        <li><a class="btn" href="https://scholar.google.com/citations?user=D29MOC0AAAAJ"><svg><use href="#i-scholar"/></svg>Google Scholar</a></li>
+        <li><a class="btn" href="https://github.com/IrisRainbowNeko"><svg><use href="#i-github"/></svg>GitHub</a></li>
+      </ul>
     </div>
-    <div class="pub">
-      <span class="title">The Right Lesson at the Right Step: Deriving Control Updates for Self-Evolving Agents</span>
-      <span class="authors">Yunhe Su*, <span class="me">Ziyi Dong*</span>, Tong Yu, Weijian Deng, Hao Li, Bowen Jiang, Pengxu Wei</span>
-      <span class="venue">arXiv:2609.34988, 2026</span>
-      <span class="note">EvoCUE learns localized instruction and skill edits from completed executions. With the LLM and tools fixed, AppWorld success rises from 13.7% to 79.2% (Test-Normal) and from 6.7% to 70.0% (Test-Challenge).</span>
-      <span class="plinks"><a href="https://arxiv.org/abs/2609.34988">arXiv</a></span>
-    </div>
-
-    <h3>Generative models</h3>
-    <div class="pub">
-      <span class="title">Can We Achieve Efficient Diffusion without Self-Attention? Distilling Self-Attention into Convolutions</span>
-      <span class="authors"><span class="me">Ziyi Dong</span>, Chengxing Zhou, Weijian Deng, Pengxu Wei, Xiangyang Ji, Liang Lin</span>
-      <span class="venue">ICCV 2025</span>
-      <span class="note">ΔConvFusion distills self-attention in pretrained diffusion models into convolutions whose cost grows linearly with resolution, with comparable image quality.</span>
-      <span class="plinks"><a href="https://arxiv.org/abs/2504.21292">arXiv</a></span>
-    </div>
-    <div class="pub">
-      <span class="title">DreamArtist: Controllable One-Shot Text-to-Image Generation via Positive-Negative Adapter</span>
-      <span class="authors"><span class="me">Ziyi Dong</span>, Pengxu Wei, Liang Lin</span>
-      <span class="venue">International Journal of Computer Vision (IJCV), 2025</span>
-      <span class="note">One-shot personalization: a positive embedding captures the reference concept and a negative embedding corrects its excesses.</span>
-      <span class="plinks"><a href="https://arxiv.org/abs/2211.11337">arXiv</a><a href="https://github.com/IrisRainbowNeko/DreamArtist-stable-diffusion">code</a><a href="https://github.com/IrisRainbowNeko/DreamArtist-sd-webui-extension">WebUI extension</a></span>
-    </div>
-    <div class="pub">
-      <span class="title">Language Generation as Optimal Control: Closed-Loop Diffusion in Latent Control Space</span>
-      <span class="authors"><span class="me">Ziyi Dong*</span>, Yuliang Huang*, Weijian Deng, Xiangyang Ji, Liang Lin, Pengxu Wei</span>
-      <span class="venue">arXiv:2605.14531, 2026</span>
-      <span class="plinks"><a href="https://arxiv.org/abs/2605.14531">arXiv</a></span>
-    </div>
-    <div class="pub">
-      <span class="title">Decoder-Only LLMs are Better Controllers for Diffusion Models</span>
-      <span class="authors"><span class="me">Ziyi Dong</span>, Yao Xiao, Pengxu Wei, Liang Lin</span>
-      <span class="venue">ACM Multimedia 2024</span>
-      <span class="plinks"><a href="https://arxiv.org/abs/2502.04412">arXiv</a></span>
-    </div>
-
-    <h3>Robustness and reliability</h3>
-    <div class="pub">
-      <span class="title">Adversarially-Aware Robust Object Detector</span>
-      <span class="authors"><span class="me">Ziyi Dong</span>, Pengxu Wei, Liang Lin</span>
-      <span class="venue">ECCV 2022, Oral (top 2.7% of submissions)</span>
-      <span class="plinks"><a href="https://arxiv.org/abs/2207.06202">arXiv</a><a href="https://github.com/IrisRainbowNeko/RobustDet">code</a></span>
-    </div>
-    <div class="pub">
-      <span class="title">When Preference Labels Fall Short: Aligning Diffusion Models from Real Data</span>
-      <span class="authors">Weiyan Chen, Weijian Deng, Yao Xiao, Weijie Tu, <span class="me">Ziyi Dong</span>, Ibrahim Radwan, Liang Lin, Pengxu Wei</span>
-      <span class="venue">ICML 2026</span>
-      <span class="plinks"><a href="https://arxiv.org/abs/2605.19839">arXiv</a></span>
-    </div>
-    <p>Other co-authored papers at NeurIPS 2025, ICML 2025, and ICLR 2025 are listed on <a href="https://scholar.google.com/citations?user=D29MOC0AAAAJ">Google Scholar</a>.</p>
-
-    <h2>Open Source</h2>
-    <ul class="plain">
-      <li><a href="https://github.com/IrisRainbowNeko/genshin_auto_fish">genshin_auto_fish</a>: a game-playing agent that combines YOLOX detection with DQN control, acting directly from the screen (4,700+ stars).</li>
-      <li><a href="https://github.com/IrisRainbowNeko/HCP-Diffusion">HCP-Diffusion</a>: a configurable toolbox for Stable Diffusion training, fine-tuning, and inference (900+ stars).</li>
-      <li><a href="https://github.com/IrisRainbowNeko/DreamArtist-stable-diffusion">DreamArtist</a>: reference implementation and WebUI extension (1,500+ stars in total).</li>
-    </ul>
-
-    <footer>Last updated December 2026.</footer>
   </div>
+</header>
+
+<nav class="topnav" aria-label="Sections">
+  <div class="wrap topnav-inner">
+    <a class="topnav-name" href="#top">Ziyi Dong</a>
+    <ul>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#papers">Papers</a></li>
+      <li><a href="#news">News</a></li>
+      <li><a href="#code">Open source</a></li>
+      <li><a href="Ziyi_Dong_CV.pdf">CV</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="main">
+
+<section class="section wrap" id="research" aria-labelledby="h-research">
+  <header class="section-head">
+    <h2 id="h-research">Research</h2>
+    <p>Two lines of work around one question: how the control layer of a large model can be learned rather than written by hand.</p>
+  </header>
+  <div class="section-body">
+    <div class="themes">
+      <article class="card theme">
+        <span class="theme-icon" aria-hidden="true"><svg><use href="#i-agent"/></svg></span>
+        <h3>LLM agents</h3>
+        <p>An LLM becomes an agent only inside a harness that decides what it sees, which of its proposed actions run, and when it stops. I learn this harness instead of engineering it by hand. HarnessNet trains it as a neural controller around a frozen LLM; EvoCUE learns targeted instruction and skill edits from the agent's own completed runs.</p>
+      </article>
+      <article class="card theme">
+        <span class="theme-icon" aria-hidden="true"><svg><use href="#i-sparkle"/></svg></span>
+        <h3>Generative models</h3>
+        <p>For diffusion models I work on the interfaces that steer them and on making them cheaper to run: one-shot personalization, decoder-only LLMs as text encoders, diffusion without self-attention, and language generation as closed-loop optimal control. Ongoing work builds compact, explicitly rendered image tokens for fast generation.</p>
+      </article>
+    </div>
+    <p class="about">I did my Ph.D. in the HCP Lab at Sun Yat-sen University, advised by <a href="http://www.linliang.net/">Prof. Liang Lin</a> and Prof. Pengxu Wei, and defended my thesis in November 2026; the degree will be conferred in December 2026. Before that, I received a B.Eng. in Intelligence Science and Technology from Central South University. During my Ph.D. I mentored seven students, including the first authors of papers at ICML 2026 and NeurIPS 2025.</p>
+  </div>
+</section>
+
+<section class="section wrap" id="papers" aria-labelledby="h-papers">
+  <header class="section-head">
+    <h2 id="h-papers">Selected papers</h2>
+    <p>* Equal contribution. The full list is on <a href="https://scholar.google.com/citations?user=D29MOC0AAAAJ">Google Scholar</a>.</p>
+  </header>
+  <div class="section-body">
+
+    <h3 class="group">LLM agents</h3>
+    <div class="pubs">
+      <article class="card pub">
+        <figure class="thumb"><img src="images/thumbs/harnessnet.webp" alt="HarnessNet overview: an engineered harness compared with a learned neural controller that issues one control per step to a frozen LLM, trained by imitation and then from task outcomes." loading="lazy" width="1100" height="413"></figure>
+        <div class="pub-text">
+          <p class="badges"><span class="badge badge-soft">arXiv 2026</span></p>
+          <h4>HarnessNet: From Engineered Harnesses to Unified Neural Feedback Control</h4>
+          <p class="authors"><b>Ziyi Dong*</b>, Hao Li*, Weijian Deng, Yunhe Su, Liang Lin, Pengxu Wei</p>
+          <p class="note">Learns the agent harness as a neural controller around a frozen LLM. Imitation matches an adapted Meta-Harness on AppWorld (86.0%); two GRPO updates from 48 training attempts raise success from 82.5% to 91.2% in a separate evaluation round.</p>
+          <p class="links"><a class="pill" href="https://arxiv.org/abs/2612.12582"><svg><use href="#i-file"/></svg>arXiv</a></p>
+        </div>
+      </article>
+      <article class="card pub">
+        <figure class="thumb"><img src="images/thumbs/evocue.webp" alt="EvoCUE overview: a lesson from a failed trip-booking task is placed at the step where it applies." loading="lazy" width="900" height="320"></figure>
+        <div class="pub-text">
+          <p class="badges"><span class="badge badge-soft">arXiv 2026</span></p>
+          <h4>The Right Lesson at the Right Step: Deriving Control Updates for Self-Evolving Agents</h4>
+          <p class="authors">Yunhe Su*, <b>Ziyi Dong*</b>, Tong Yu, Weijian Deng, Hao Li, Bowen Jiang, Pengxu Wei</p>
+          <p class="note">EvoCUE learns localized instruction and skill edits from completed executions. With the LLM and tools fixed, AppWorld success rises from 13.7% to 79.2% (Test-Normal) and from 6.7% to 70.0% (Test-Challenge).</p>
+          <p class="links"><a class="pill" href="https://arxiv.org/abs/2609.34988"><svg><use href="#i-file"/></svg>arXiv</a></p>
+        </div>
+      </article>
+    </div>
+
+    <h3 class="group">Generative models</h3>
+    <div class="pubs">
+      <article class="card pub">
+        <figure class="thumb thumb-photo"><img src="images/thumbs/convfusion.webp" alt="Two Stable Diffusion 1.5 samples generated with ΔConvFusion blocks in place of self-attention." loading="lazy" width="406" height="198"></figure>
+        <div class="pub-text">
+          <p class="badges"><span class="badge">ICCV 2025</span></p>
+          <h4>Can We Achieve Efficient Diffusion without Self-Attention? Distilling Self-Attention into Convolutions</h4>
+          <p class="authors"><b>Ziyi Dong</b>, Chengxing Zhou, Weijian Deng, Pengxu Wei, Xiangyang Ji, Liang Lin</p>
+          <p class="note">ΔConvFusion shows that self-attention in pretrained diffusion models is largely local, and distills it into convolution blocks whose cost grows linearly with resolution, with comparable image quality.</p>
+          <p class="links"><a class="pill" href="https://arxiv.org/abs/2504.21292"><svg><use href="#i-file"/></svg>arXiv</a><a class="pill" href="https://github.com/IrisRainbowNeko/ConvFusion"><svg><use href="#i-code"/></svg>Code</a></p>
+        </div>
+      </article>
+      <article class="card pub">
+        <figure class="thumb thumb-photo"><img src="images/thumbs/dreamartist.webp" alt="DreamArtist results: from one reference image, new images in many contexts." loading="lazy" width="713" height="400"></figure>
+        <div class="pub-text">
+          <p class="badges"><span class="badge">IJCV 2025</span></p>
+          <h4>DreamArtist: Controllable One-Shot Text-to-Image Generation via Positive-Negative Adapter</h4>
+          <p class="authors"><b>Ziyi Dong</b>, Pengxu Wei, Liang Lin</p>
+          <p class="note">One-shot personalization: a positive embedding captures the reference concept and a negative embedding corrects its excesses, keeping generations faithful and editable.</p>
+          <p class="links"><a class="pill" href="https://arxiv.org/abs/2211.11337"><svg><use href="#i-file"/></svg>arXiv</a><a class="pill" href="https://github.com/IrisRainbowNeko/DreamArtist-stable-diffusion"><svg><use href="#i-code"/></svg>Code</a><a class="pill" href="https://github.com/IrisRainbowNeko/DreamArtist-sd-webui-extension"><svg><use href="#i-code"/></svg>WebUI extension</a></p>
+        </div>
+      </article>
+      <article class="card pub">
+        <figure class="thumb"><img src="images/thumbs/manta.webp" alt="Generation trajectories: terminal-cost-only methods compared with optimal control." loading="lazy" width="720" height="332"></figure>
+        <div class="pub-text">
+          <p class="badges"><span class="badge badge-soft">arXiv 2026</span></p>
+          <h4>Language Generation as Optimal Control: Closed-Loop Diffusion in Latent Control Space</h4>
+          <p class="authors"><b>Ziyi Dong*</b>, Yuliang Huang*, Weijian Deng, Xiangyang Ji, Liang Lin, Pengxu Wei</p>
+          <p class="note">Manta-LM treats text generation as a closed-loop control problem over a latent diffusion process.</p>
+          <p class="links"><a class="pill" href="https://arxiv.org/abs/2605.14531"><svg><use href="#i-file"/></svg>arXiv</a></p>
+        </div>
+      </article>
+      <article class="card pub">
+        <figure class="thumb thumb-photo"><img src="images/thumbs/llmdiff.webp" alt="Two images generated by LLMDiff from long text prompts." loading="lazy" width="740" height="360"></figure>
+        <div class="pub-text">
+          <p class="badges"><span class="badge">ACM MM 2024</span></p>
+          <h4>Decoder-Only LLMs are Better Controllers for Diffusion Models</h4>
+          <p class="authors"><b>Ziyi Dong</b>, Yao Xiao, Pengxu Wei, Liang Lin</p>
+          <p class="note">LLMDiff derives text features from decoder-only LLMs and connects them to text-to-image diffusion through a lightweight adapter.</p>
+          <p class="links"><a class="pill" href="https://arxiv.org/abs/2502.04412"><svg><use href="#i-file"/></svg>arXiv</a></p>
+        </div>
+      </article>
+    </div>
+
+    <h3 class="group">Robustness</h3>
+    <div class="pubs">
+      <article class="card pub pub-wide">
+        <figure class="thumb"><img src="images/thumbs/robustdet.webp" alt="RobustDet architecture." loading="lazy" width="800" height="267"></figure>
+        <div class="pub-text">
+          <p class="badges"><span class="badge">ECCV 2022</span><span class="badge badge-glow">Oral</span></p>
+          <h4>Adversarially-Aware Robust Object Detector</h4>
+          <p class="authors"><b>Ziyi Dong</b>, Pengxu Wei, Liang Lin</p>
+          <p class="note">RobustDet uses an adversarially-aware discriminator to separate robust and non-robust features within one detector, improving adversarial robustness with little loss on clean images.</p>
+          <p class="links"><a class="pill" href="https://arxiv.org/abs/2207.06202"><svg><use href="#i-file"/></svg>arXiv</a><a class="pill" href="https://github.com/IrisRainbowNeko/RobustDet"><svg><use href="#i-code"/></svg>Code</a></p>
+        </div>
+      </article>
+    </div>
+
+    <h3 class="group">More papers</h3>
+    <ul class="card more">
+      <li><span class="more-title">When Preference Labels Fall Short: Aligning Diffusion Models from Real Data</span><span class="more-meta"><span class="badge badge-mini">ICML 2026</span>Weiyan Chen, Weijian Deng, Yao Xiao, Weijie Tu, <b>Ziyi Dong</b>, Ibrahim Radwan, Liang Lin, Pengxu Wei</span></li>
+      <li><span class="more-title">Delving into Cascaded Instability: A Lipschitz Continuity View on Image Restoration and Object Detection Synergy</span><span class="more-meta"><span class="badge badge-mini">NeurIPS 2025</span>Qing Zhao, Weijian Deng, Pengxu Wei, <b>Ziyi Dong</b>, Hannan Lu, Xiangyang Ji, Liang Lin</span></li>
+      <li><span class="more-title">Are High-Quality AI-Generated Images More Difficult for Models to Detect?</span><span class="more-meta"><span class="badge badge-mini">ICML 2025</span>Yao Xiao, Binbin Yang, Weiyan Chen, Jiahao Chen, Zijie Cao, <b>Ziyi Dong</b>, Xiangyang Ji, Liang Lin, Wei Ke, Pengxu Wei</span></li>
+      <li><span class="more-title">Towards Understanding the Robustness of Diffusion-Based Purification: A Stochastic Perspective</span><span class="more-meta"><span class="badge badge-mini">ICLR 2025</span>Yiming Liu, Kezhao Liu, Yao Xiao, <b>Ziyi Dong</b>, Xiaogang Xu, Pengxu Wei, Liang Lin</span></li>
+      <li><span class="more-title">Unveiling Perceptual Artifacts: A Fine-Grained Benchmark for Interpretable AI-Generated Image Detection</span><span class="more-meta"><span class="badge badge-mini badge-soft">arXiv 2026</span>Yao Xiao, Weiyan Chen, Jiahao Chen, Zijie Cao, Weijian Deng, Binbin Yang, <b>Ziyi Dong</b>, Xiangyang Ji, Wei Ke, Pengxu Wei, Liang Lin</span></li>
+      <li><span class="more-title">A Large-scale Dataset for Robust Complex Anime Scene Text Detection</span><span class="more-meta"><span class="badge badge-mini badge-soft">arXiv 2025</span><b>Ziyi Dong</b>, Yurui Zhang, Changmao Li, Naomi Rue Golding, Qing Long</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section wrap" id="news" aria-labelledby="h-news">
+  <header class="section-head">
+    <h2 id="h-news">News</h2>
+  </header>
+  <div class="section-body">
+    <ol class="card timeline">
+      <li><time>Dec 2026</time><p>I am looking for a postdoctoral position starting in spring 2027.</p></li>
+      <li><time>Dec 2026</time><p>HarnessNet, a learned neural harness for frozen LLMs, is on <a href="https://arxiv.org/abs/2612.12582">arXiv</a>.</p></li>
+      <li><time>Nov 2026</time><p>Defended my Ph.D. thesis, <cite>Controllable Generative Models with Efficient Training and Inference</cite>.</p></li>
+      <li><time>Sep 2026</time><p>EvoCUE is on <a href="https://arxiv.org/abs/2609.34988">arXiv</a>.</p></li>
+      <li><time>May 2026</time><p>Manta-LM is on <a href="https://arxiv.org/abs/2605.14531">arXiv</a>.</p></li>
+      <li><time>2026</time><p>Our paper on aligning diffusion models from real data was accepted to ICML 2026.</p></li>
+      <li><time>2025</time><p>ΔConvFusion was accepted to ICCV 2025, and DreamArtist was published in IJCV.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section wrap" id="code" aria-labelledby="h-code">
+  <header class="section-head">
+    <h2 id="h-code">Open source</h2>
+    <p>About <strong>9,300 GitHub stars</strong> in total (December 2026). I maintain these repositories and answer users' questions in the issue threads.</p>
+  </header>
+  <div class="section-body">
+    <div class="repos">
+      <a class="card repo repo-wide" href="https://github.com/IrisRainbowNeko/genshin_auto_fish">
+        <img src="images/site/repo-fish.webp" alt="" loading="lazy" width="800" height="501">
+        <span class="repo-body">
+          <span class="repo-head"><span class="repo-name">genshin_auto_fish</span><span class="stars"><svg><use href="#i-star"/></svg>4,735</span></span>
+          <span class="repo-desc">A game-playing agent that combines YOLOX detection with DQN control and acts directly from the screen.</span>
+        </span>
+      </a>
+      <a class="card repo" href="https://github.com/IrisRainbowNeko/DreamArtist-stable-diffusion">
+        <img src="images/site/repo-dreamartist.webp" alt="" loading="lazy" width="800" height="565">
+        <span class="repo-body">
+          <span class="repo-head"><span class="repo-name">DreamArtist</span><span class="stars"><svg><use href="#i-star"/></svg>1,541</span></span>
+          <span class="repo-desc">The reference implementation and its Stable Diffusion WebUI extension, counted together.</span>
+        </span>
+      </a>
+      <a class="card repo" href="https://github.com/IrisRainbowNeko/HCP-Diffusion">
+        <img src="images/site/repo-hcp.webp" alt="" loading="lazy" width="800" height="536">
+        <span class="repo-body">
+          <span class="repo-head"><span class="repo-name">HCP-Diffusion</span><span class="stars"><svg><use href="#i-star"/></svg>908</span></span>
+          <span class="repo-desc">A configurable toolbox for Stable Diffusion training, fine-tuning, and inference, with guides in English and Chinese.</span>
+        </span>
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer wrap">
+  <p class="footer-name">Ziyi Dong</p>
+  <ul>
+    <li><a href="mailto:rainbow-neko@outlook.com">rainbow-neko@outlook.com</a></li>
+    <li><a href="https://scholar.google.com/citations?user=D29MOC0AAAAJ">Google Scholar</a></li>
+    <li><a href="https://github.com/IrisRainbowNeko">GitHub</a></li>
+  </ul>
+  <p class="footer-note">Last updated December 2026</p>
+</footer>
+
+<script src="assets/site.js" defer></script>
 </body>
 </html>
